@@ -73,8 +73,8 @@
     if (!track || !dots || originalSlides.length === 0) return;
 
     // 1. DUAS VELOCIDADES DIFERENTES DE TRANSIÇÃO
-    var AUTO_TRANSITION = 'transform 2s cubic-bezier(0.25, 1, 0.5, 1)'; // Deslize longo e elegante para o auto
-    var MANUAL_TRANSITION = 'transform 0.3s ease-out';                      // Resposta rápida para cliques/touch
+    var AUTO_TRANSITION = 'transform 2s cubic-bezier(0.25, 1, 0.5, 1)'; 
+    var MANUAL_TRANSITION = 'transform 0.3s ease-out';                     
 
     var slidesCount = originalSlides.length;
     var isTransitioning = false;
@@ -193,7 +193,7 @@
       
       clearInterval(autoplayInterval);
       autoplayInterval = setInterval(function () {
-        if (!isTransitioning) slide(1, true); // true ativa o estilo AUTO_TRANSITION
+        if (!isTransitioning) slide(1, true); 
       }, 9000); 
     }
 
